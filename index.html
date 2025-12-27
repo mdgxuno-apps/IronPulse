@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IronPulse Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              gym: {
+                bg: 'var(--gym-bg)',
+                card: 'var(--gym-card)',
+                primary: 'var(--gym-primary)',
+                accent: 'var(--gym-accent)',
+                text: 'var(--gym-text)',
+                muted: 'var(--gym-muted)',
+                input: 'var(--gym-input)',
+                border: 'var(--gym-border)',
+                hover: 'var(--gym-hover)',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        /* Light Mode Variables */
+        --gym-bg: #f1f5f9;        /* Slate 100 */
+        --gym-card: #ffffff;      /* White */
+        --gym-text: #0f172a;      /* Slate 900 */
+        --gym-muted: #64748b;     /* Slate 500 */
+        --gym-primary: #0891b2;   /* Cyan 600 */
+        --gym-accent: #e11d48;    /* Rose 600 */
+        --gym-input: #f1f5f9;     /* Slate 100 - Distinct input bg for light mode */
+        --gym-border: #cbd5e1;    /* Slate 300 */
+        --gym-hover: #f8fafc;     /* Slate 50 */
+      }
+
+      .dark {
+        /* Dark Mode Variables */
+        --gym-bg: #0f172a;        /* Slate 950 */
+        --gym-card: #1e293b;      /* Slate 800 */
+        --gym-text: #f1f5f9;      /* Slate 100 */
+        --gym-muted: #94a3b8;     /* Slate 400 */
+        --gym-primary: #06b6d4;   /* Cyan 500 */
+        --gym-accent: #f43f5e;    /* Rose 500 */
+        --gym-input: #0f172a;     /* Slate 950 - Distinct input bg for dark mode */
+        --gym-border: #334155;    /* Slate 700 */
+        --gym-hover: #334155;     /* Slate 700 */
+      }
+
+      body {
+        background-color: var(--gym-bg);
+        color: var(--gym-text);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--gym-bg); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gym-border); 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--gym-muted); 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react-confetti": "https://esm.sh/react-confetti@6.1.0?external=react,react-dom",
+    "firebase/app": "https://esm.sh/firebase@10.13.0/app",
+    "firebase/auth": "https://esm.sh/firebase@10.13.0/auth",
+    "firebase/firestore": "https://esm.sh/firebase@10.13.0/firestore",
+    "firebase/": "https://esm.sh/firebase@^12.7.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
